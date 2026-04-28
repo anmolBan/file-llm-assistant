@@ -1,0 +1,37 @@
+Jane Smith
+Data Scientist
+San Francisco, USA
+jane.smith@email.com | linkedin.com/in/janesmith
+
+SUMMARY
+Data scientist with 5 years of experience in machine learning, predictive modeling, 
+and large-scale data analysis.
+
+SKILLS
+Python, Pandas, NumPy
+Machine Learning
+TensorFlow, Scikit-Learn
+SQL
+Data Visualization (Tableau, PowerBI)
+
+EXPERIENCE
+
+Senior Data Scientist
+DataSphere Analytics
+2022 – Present
+
+• Developed churn prediction models improving retention by 18%
+• Built automated data pipelines processing 10M+ records daily
+• Implemented machine learning models using Scikit-Learn and TensorFlow
+
+Data Analyst
+Insight Metrics
+2019 – 2022
+
+• Performed exploratory data analysis for marketing campaigns
+• Built dashboards in Tableau for executive reporting
+
+EDUCATION
+MSc Data Science
+Stanford University
+2019

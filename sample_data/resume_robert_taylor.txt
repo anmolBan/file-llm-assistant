@@ -1,0 +1,35 @@
+Robert Taylor
+Financial Analyst
+New York, USA
+
+SUMMARY
+Financial analyst with expertise in financial modeling, forecasting, 
+and investment analysis.
+
+SKILLS
+Financial Modeling
+Excel
+Python
+SQL
+PowerBI
+
+EXPERIENCE
+
+Senior Financial Analyst
+CapitalEdge Finance
+2022 – Present
+
+• Built financial models for investment portfolio analysis
+• Automated reporting using Python scripts
+
+Financial Analyst
+Global Finance Corp
+2019 – 2022
+
+• Conducted risk analysis and financial forecasting
+• Prepared quarterly financial reports
+
+EDUCATION
+BSc Finance
+New York University
+2019

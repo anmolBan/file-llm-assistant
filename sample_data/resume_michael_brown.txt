@@ -1,0 +1,39 @@
+Michael Brown
+DevOps Engineer
+Austin, Texas
+michael.brown@email.com
+
+SUMMARY
+DevOps engineer specializing in infrastructure automation, CI/CD pipelines, 
+and cloud architecture.
+
+SKILLS
+AWS
+Terraform
+Docker
+Kubernetes
+Jenkins
+Python
+Linux
+
+EXPERIENCE
+
+DevOps Engineer
+CloudScale Systems
+2021 – Present
+
+• Automated infrastructure using Terraform
+• Managed Kubernetes clusters serving 200k users
+• Reduced deployment time from 40 minutes to 5 minutes
+
+System Administrator
+NetSecure IT
+2018 – 2021
+
+• Managed Linux servers and network infrastructure
+• Implemented monitoring using Prometheus and Grafana
+
+EDUCATION
+BSc Information Technology
+Texas State University
+2018

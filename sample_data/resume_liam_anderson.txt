@@ -1,0 +1,34 @@
+Liam Anderson
+Cybersecurity Analyst
+Washington DC
+
+SUMMARY
+Cybersecurity professional experienced in threat detection, 
+vulnerability assessment, and incident response.
+
+SKILLS
+Network Security
+Penetration Testing
+SIEM
+Python
+Linux
+
+EXPERIENCE
+
+Cybersecurity Analyst
+SecureShield Technologies
+2021 – Present
+
+• Monitored network traffic using SIEM tools
+• Conducted vulnerability scans and penetration testing
+
+Security Intern
+CyberSafe Labs
+2019 – 2021
+
+• Assisted in security audits and risk assessments
+
+EDUCATION
+BSc Cybersecurity
+George Washington University
+2019

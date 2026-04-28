@@ -1,0 +1,39 @@
+John Doe
+Software Engineer
+New York, USA
+john.doe@email.com | +1-555-214-8892 | github.com/johndoe
+
+SUMMARY
+Software engineer with 4 years of experience building scalable backend systems and REST APIs. 
+Strong experience in Python, microservices architecture, and cloud deployment.
+
+SKILLS
+Python, FastAPI, Django
+Docker, Kubernetes
+PostgreSQL, Redis
+AWS (EC2, S3, RDS)
+Git, CI/CD
+
+EXPERIENCE
+
+Software Engineer
+TechNova Solutions
+2021 – Present
+
+• Built REST APIs using FastAPI handling 50k+ daily requests
+• Designed PostgreSQL schemas improving query performance by 35%
+• Containerized applications using Docker and deployed on Kubernetes
+• Implemented CI/CD pipelines using GitHub Actions
+
+Junior Software Engineer
+CodeBridge Inc.
+2019 – 2021
+
+• Developed backend services using Django
+• Implemented authentication and role-based authorization
+• Optimized database queries reducing response time by 20%
+
+EDUCATION
+BSc Computer Science
+University of Illinois
+2019
